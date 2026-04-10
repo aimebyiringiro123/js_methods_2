@@ -1,1 +1,1 @@
-# javaScript_methods_2
+# js_methods_2
